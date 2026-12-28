@@ -1,0 +1,21 @@
+{
+  "name": "量化站",
+  "short_name": "量化站",
+  "description": "35 款 EA ＋ 4 款 MT 指标全部已实盘，策略统一放在 QQ 群 1137448605（量化站·AI交易社区）。QQ：1540551591，微信：Cgr720。不承诺收益，风险自担。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
