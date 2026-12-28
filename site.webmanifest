@@ -1,7 +1,7 @@
 {
-  "name": "量化站",
-  "short_name": "量化站",
-  "description": "35 款 EA ＋ 4 款 MT 指标全部已实盘，策略统一放在 QQ 群 1137448605（量化站·AI交易社区）。QQ：1540551591，微信：Cgr720。不承诺收益，风险自担。",
+  "name": "水墨量化",
+  "short_name": "水墨量化",
+  "description": "35 款 EA ＋ 4 款 MT 指标全部已回测，策略统一放在 QQ 群 1137448605（量化站·AI交易社区）。QQ：1540551591，微信：Cgr720。不承诺收益，风险自担。",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",

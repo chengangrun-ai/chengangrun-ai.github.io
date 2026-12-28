@@ -15,3 +15,54 @@ section[id],section[aria-labelledby],div[id]{scroll-margin-top:88px}
 #pricing span[class*="bg-sky-500/12"]{display:none!important}
 #stories [role="tablist"]{scrollbar-width:thin!important;scrollbar-color:rgba(120,120,120,.45) transparent;padding-bottom:6px}
 button[aria-label="Toggle theme"],button[aria-label="Switch to dark theme"],button[aria-label="Switch to light theme"]{display:none!important;visibility:hidden!important;pointer-events:none!important}
+@media (max-width: 767px) {
+header[aria-label="站点导航"]{padding:12px 14px 0!important}
+header[aria-label="站点导航"] > div:first-child{height:40px!important;border-radius:11px!important}
+header[aria-label="站点导航"] a[aria-label$="首页"]{font-size:14px!important}
+section#hero{min-height:94svh!important}
+section[aria-label="说明"]{height:auto!important;padding:36px 0 16px!important}
+section[aria-label="说明"] > div.sticky{position:relative!important;top:auto!important;height:auto!important;overflow:visible!important}
+section[aria-label="说明"] > div.sticky > div:first-child{padding-top:0!important;padding-bottom:0!important}
+section[aria-label="说明"] p[aria-hidden="true"]{font-size:1.6rem!important;line-height:1.25!important}
+section[aria-label="说明"] p[aria-hidden="true"] span{opacity:1!important}
+section[aria-label="说明"] div.absolute.inset-3{position:relative!important;inset:auto!important;width:calc(100% - 32px)!important;margin:24px auto 0!important;aspect-ratio:16/10!important;border-radius:18px!important;opacity:1!important;transform:none!important}
+section[aria-label="说明"] div.absolute.inset-3 > img{object-fit:cover!important}
+section[aria-label="说明"] div.absolute.inset-3 > span{opacity:1!important}
+section[aria-label="说明"]{scroll-margin-top:84px!important}
+section[aria-label="说明"] div.absolute.inset-3 > div{display:none!important}
+#features{scroll-margin-top:76px!important}
+#features{height:auto!important;padding:40px 0 20px!important}
+#features > div.sticky{position:relative!important;top:auto!important;height:auto!important;overflow:visible!important}
+#features > div.sticky > div:first-child{padding-top:0!important}
+#features h2#features-heading{font-size:2rem!important;opacity:1!important;transform:none!important}
+#features h2#features-heading + p[aria-hidden="true"]{display:none!important}
+#features > div.sticky > div:nth-child(2){flex:none!important;padding:22px 14px 0!important}
+#features > div.sticky > div:nth-child(2) > div{height:auto!important}
+#features div.z-30.pointer-events-none{display:none!important}
+#features ul.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:none!important;grid-auto-rows:auto!important;height:auto!important;gap:10px!important}
+#features ul.grid > li{opacity:1!important;transform:none!important;height:auto!important;min-height:0!important}
+#features ul.grid > li > div{height:auto!important;aspect-ratio:8/5!important;transform:none!important}
+#features ul.grid figure{height:100%!important;aspect-ratio:8/5!important;border-radius:12px!important}
+#features ul.grid figure img{filter:none!important;object-fit:cover!important}
+#benchmarks,#stories,section[aria-labelledby="formats-heading"],#pricing,#faq{padding-top:56px!important;padding-bottom:48px!important}
+#benchmarks-heading,#stories-heading,#formats-heading,#pricing h2,#faq h2{font-size:1.95rem!important;line-height:1.12!important}
+#benchmarks .mt-12,#stories .mt-12,section[aria-labelledby="formats-heading"] .mt-12{margin-top:26px!important}
+#benchmarks .grid.gap-10{padding:20px!important;gap:24px!important}
+#benchmarks p.font-serif{font-size:3.6rem!important}
+#stories div.mt-12 > div.grid{display:flex!important;flex-direction:column!important;gap:14px!important;padding:10px!important}
+#stories div.mt-12 > div.grid > figure{order:-1;aspect-ratio:16/10!important;border-radius:12px!important;margin:0!important}
+#stories figure img{object-fit:contain!important}
+#stories div.mt-12 > div.grid > div.flex{min-height:0!important;padding:12px 8px 10px!important}
+#stories div[class*="min-h-"]{min-height:0!important;height:auto!important}
+#stories blockquote p{font-size:1.35rem!important}
+#stories blockquote footer{margin-top:18px!important;font-size:13px!important}
+#stories [role="tablist"]{margin-top:20px!important;margin-left:-8px!important;margin-right:-8px!important;padding-left:8px!important;padding-right:8px!important;gap:20px!important}
+#stories [role="tablist"] button{font-size:14px!important}
+#pricing ul.mt-12{margin-top:28px!important}
+#pricing .rounded-[15px].p-6{padding:20px!important}
+#pricing .text-[3.75rem]{font-size:3rem!important}
+#pricing .mt-4.md:mt-5 > div{gap:16px!important;padding:14px!important}
+#pricing .min-h-[220px]{min-height:160px!important}
+#faq button[class*="rounded-2xl"]{padding:16px 18px!important;font-size:15px!important}
+footer > div.mx-auto{padding-bottom:32px!important}
+}
