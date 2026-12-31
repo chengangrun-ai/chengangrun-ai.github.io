@@ -62,6 +62,9 @@ footer{border-top:1px solid var(--line);padding:28px;text-align:center;font-size
 .rk-head{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
 .rk h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,38px);font-weight:400;letter-spacing:.03em;line-height:1.2;margin:8px 0 0}
 .rk-sub{font-size:13px;color:var(--muted);line-height:1.8;margin:8px 0 0;max-width:620px}
+.rk-note{font-size:13px;color:var(--ink);line-height:1.8;margin:8px 0 0}
+.rk-note i{font-style:normal;color:var(--gold);font-weight:600;letter-spacing:.04em;margin-right:8px}
+.rk-note .nw{white-space:nowrap}
 .rk-ctl{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .rk-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0}
 .rk-chip{font-size:12px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);cursor:pointer;background:#fff;transition:.15s;font-family:inherit}
@@ -121,6 +124,7 @@ footer{border-top:1px solid var(--line);padding:28px;text-align:center;font-size
         <div class="kicker">BACKTEST RANKING · <span id="rk-total">127</span> STRATEGIES</div>
         <h2 id="rk-h">回测排行榜</h2>
         <p class="rk-sub">同一段历史行情跑出来的结果，谁靠前、谁靠后一眼看清。搜名字可以直接查名次；点一行跳到对应的策略卡。</p>
+        <p class="rk-note"><i>回测使用本金</i><span class="nw">美金账户 1 万美元起</span> · <span class="nw">美分账户 10 万美分起</span></p>
       </div>
       <div class="rk-ctl">
         <div class="rk-chips" id="rk-boards" role="group" aria-label="账户类型"></div>
@@ -4613,6 +4617,7 @@ footer{border-top:1px solid var(--line);padding:28px;text-align:center;font-size
   if (!D || !D.boards || !D.boards.length) { list.innerHTML = '<li class="rk-msg">排行榜数据没读到，刷新页面再试一次。</li>'; return; }
   var S = { board: 0, sort: 'net', dir: 'desc', all: false };
   var SORTS = [['net', '净利'], ['pf', 'PF'], ['dd', '最大亏损'], ['trades', '单数']];
+  var DEP = { usd: '1 万美元起', cent: '10 万美分起' }; // 各账户本金口径（与回测排名表一致）
   var f2 = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   var f0 = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
@@ -4670,7 +4675,7 @@ footer{border-top:1px solid var(--line);padding:28px;text-align:center;font-size
       text += ' · 按' + label + (S.dir === 'asc' ? '从低到高' : '从高到低');
       if (rows.length > shown.length) text += ' · 先显示前 ' + shown.length + ' 款';
     }
-    sum.textContent = text;
+    sum.textContent = text + ' · ' + b.name + '本金 ' + (DEP[b.id] || b.deposit);
 
     var needMore = !searching && !S.all && rows.length > PAGE;
     moreBtn.hidden = !needMore;
