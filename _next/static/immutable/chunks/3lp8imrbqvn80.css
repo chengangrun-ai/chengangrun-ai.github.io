@@ -66,3 +66,7 @@ section[aria-label="说明"] div.absolute.inset-3 > div{display:none!important}
 #faq button[class*="rounded-2xl"]{padding:16px 18px!important;font-size:15px!important}
 footer > div.mx-auto{padding-bottom:32px!important}
 }
+@media (min-width: 768px) and (max-width: 839px) {
+/* 导航加到 6 项后，窄平板宽度（768–839px）放不下：只收紧导航项左右内边距 12px→8px，其余不动 */
+header[aria-label="站点导航"] ul > li > a{padding-left:8px!important;padding-right:8px!important}
+}
